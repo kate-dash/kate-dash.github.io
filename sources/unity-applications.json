@@ -1,0 +1,268 @@
+[
+  {
+    "key": "entrance",
+    "alt": "Входная группа Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-entrance-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/entrance-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 103380
+      },
+      {
+        "src": "/assets/unity-applications/entrance-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 305490
+      }
+    ]
+  },
+  {
+    "key": "flags",
+    "alt": "Флаги Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-flags-editorial-v2.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/flags-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 126868
+      },
+      {
+        "src": "/assets/unity-applications/flags-1122.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 196642
+      }
+    ]
+  },
+  {
+    "key": "sign-close",
+    "alt": "Вывеска Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-sign-close-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/sign-close-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 76400
+      },
+      {
+        "src": "/assets/unity-applications/sign-close-1122.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 133820
+      }
+    ]
+  },
+  {
+    "key": "facade",
+    "alt": "Приветственный баннер на фасаде",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-facade-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/facade-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 81480
+      },
+      {
+        "src": "/assets/unity-applications/facade-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 221602
+      }
+    ]
+  },
+  {
+    "key": "sports",
+    "alt": "Баннеры спортивной площадки",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-sports-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/sports-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 99906
+      },
+      {
+        "src": "/assets/unity-applications/sports-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 276758
+      }
+    ]
+  },
+  {
+    "key": "wall",
+    "alt": "Графика в пространстве кэмпа",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-wall-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/wall-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 44664
+      },
+      {
+        "src": "/assets/unity-applications/wall-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 130294
+      }
+    ]
+  },
+  {
+    "key": "stairs",
+    "alt": "Оформление лестницы",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-stairs-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/stairs-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 32250
+      },
+      {
+        "src": "/assets/unity-applications/stairs-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 78322
+      }
+    ]
+  },
+  {
+    "key": "bins",
+    "alt": "Система сортировки отходов",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-bins-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/bins-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 51814
+      },
+      {
+        "src": "/assets/unity-applications/bins-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 149688
+      }
+    ]
+  },
+  {
+    "key": "eco",
+    "alt": "Экологический баннер Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-eco-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/eco-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 60180
+      },
+      {
+        "src": "/assets/unity-applications/eco-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 169994
+      }
+    ]
+  },
+  {
+    "key": "apparel",
+    "alt": "Футболка и кепка Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-apparel-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/apparel-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 44072
+      },
+      {
+        "src": "/assets/unity-applications/apparel-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 150264
+      }
+    ]
+  },
+  {
+    "key": "tableware",
+    "alt": "Кружка и посуда Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-tableware-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/tableware-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 34816
+      },
+      {
+        "src": "/assets/unity-applications/tableware-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 91196
+      }
+    ]
+  },
+  {
+    "key": "stationery",
+    "alt": "Печатные материалы Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-stationery-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/stationery-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 42708
+      },
+      {
+        "src": "/assets/unity-applications/stationery-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 163286
+      }
+    ]
+  },
+  {
+    "key": "car",
+    "alt": "Оформление автомобиля Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-car-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/car-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 96766
+      },
+      {
+        "src": "/assets/unity-applications/car-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 252334
+      }
+    ]
+  },
+  {
+    "key": "jetski",
+    "alt": "Оформление гидроцикла Unity",
+    "original": "/Users/ekaterinazaitseva/Documents/Портфолио/cover-work/branding-applications/unity-jetski-editorial-v1.png",
+    "versions": [
+      {
+        "src": "/assets/unity-applications/jetski-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 65398
+      },
+      {
+        "src": "/assets/unity-applications/jetski-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 192342
+      }
+    ]
+  }
+]

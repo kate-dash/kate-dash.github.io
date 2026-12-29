@@ -56,3 +56,7 @@ for p in data:
  (target/'index.html').write_text(head+'<body class="brand-case branding-review">'+header+'<main>'+hero+''.join(sections)+cta+'</main>'+footer+('<script src="/assets/site.js"></script>' if p['slug']=='unity-branding' else '')+'</body></html>')
 (R/'sources/branding-review.json').write_text(json.dumps({'status':'Добавлены в подборку брендинга; на главной не показаны','projects':data,'assets':manifest},ensure_ascii=False,indent=2))
 print('Generated three branding cases and',len(manifest),'assets')
+
+# Preserve the expanded Unity application gallery on regeneration.
+from update_unity_applications import update as update_unity_applications
+update_unity_applications()

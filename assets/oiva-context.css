@@ -1,0 +1,7 @@
+/* Oiva context uses the shared case grid and viewer component. */
+.case-oiva .oiva-live-link{display:inline-flex;align-items:center;gap:12px;margin-top:24px;font-size:17px;font-weight:500;line-height:1.35;letter-spacing:0;text-decoration:underline;text-underline-offset:6px}
+.case-oiva .oiva-live-link svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;flex:none}
+.case-oiva .oiva-before-summary{padding-bottom:32px}
+.case-oiva .oiva-before-media{padding-top:0}
+@media(min-width:761px){.case-oiva .oiva-before-media{padding-inline:0}.case-oiva .oiva-before-media .case-viewers{display:grid;width:min(100% - 64px,1500px);margin-inline:auto;grid-template-columns:minmax(230px,var(--case-info-column)) minmax(0,1fr);column-gap:var(--case-info-gap)}.case-oiva .oiva-before-media .case-viewer{grid-column:2;width:100%;min-width:0}}
+@media(min-width:761px) and (max-width:900px){.case-oiva .oiva-before-media .case-viewers{grid-template-columns:30% minmax(0,1fr)}}

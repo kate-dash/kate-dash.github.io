@@ -1,0 +1,14 @@
+/* This stylesheet is loaded only by /full-pages/. */
+.full-pages-mode .case-viewer{height:auto!important;min-height:0!important;max-height:none!important;align-self:start!important;min-width:0}
+.full-pages-mode .case-viewer :is(.screen,.phone){height:auto!important;min-height:0!important;max-height:none!important}
+.full-pages-mode :is(.screen-body,.phone-body){height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;overscroll-behavior:auto!important;scroll-snap-type:none!important}
+.full-pages-mode :is(.screen-body,.phone-body) img{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;object-fit:contain!important;transform:none!important}
+.full-pages-mode .case-viewer:has(.phone){width:min(100%,390px)!important;max-width:390px!important;margin-inline:auto!important;justify-self:center!important}
+.full-pages-mode .case-viewer .phone{width:100%!important;max-width:none!important;margin:0!important}
+.full-pages-mode :is(.case-viewers,.kl-home-grid,.cap-main-views,.if-view-grid,.snk-blog-views):has(.screen):has(.phone){display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-items:start!important;row-gap:56px!important}
+.full-pages-mode :is(.kl-home-grid,.cap-main-views,.if-view-grid,.snk-blog-views):has(.screen):has(.phone)>div{width:100%!important;min-width:0;max-width:none!important;grid-column:auto!important}
+.full-pages-mode :is(.kl-pages-overview,.cap-pages-overview){grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}
+.full-pages-mode :is(.kl-pages-overview,.cap-pages-overview) img{height:auto!important;max-height:none!important;object-fit:contain!important}
+.full-pages-mode .full-pages-image-link{display:block;line-height:0;color:inherit}
+.full-pages-mode .full-pages-image-link:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:760px){.full-pages-mode :is(.kl-pages-overview,.cap-pages-overview){grid-template-columns:minmax(0,1fr)!important}.full-pages-mode :is(.case-viewers,.kl-home-grid,.cap-main-views,.if-view-grid,.snk-blog-views):has(.screen):has(.phone){row-gap:40px!important}}

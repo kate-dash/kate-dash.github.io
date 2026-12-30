@@ -1,0 +1,240 @@
+{
+  "mother": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "mother-768.webp"
+      ],
+      [
+        1536,
+        "mother-1536.webp"
+      ]
+    ]
+  },
+  "muse": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "muse-768.webp"
+      ],
+      [
+        1536,
+        "muse-1536.webp"
+      ]
+    ]
+  },
+  "library": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "library-768.webp"
+      ],
+      [
+        1536,
+        "library-1536.webp"
+      ]
+    ]
+  },
+  "max": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "max-768.webp"
+      ],
+      [
+        1536,
+        "max-1536.webp"
+      ]
+    ]
+  },
+  "series": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "series-768.webp"
+      ],
+      [
+        1536,
+        "series-1536.webp"
+      ]
+    ]
+  },
+  "magazine": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "magazine-768.webp"
+      ],
+      [
+        1536,
+        "magazine-1536.webp"
+      ]
+    ]
+  },
+  "exhibition": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "exhibition-768.webp"
+      ],
+      [
+        1536,
+        "exhibition-1536.webp"
+      ]
+    ]
+  },
+  "symphony": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "symphony-768.webp"
+      ],
+      [
+        1536,
+        "symphony-1536.webp"
+      ]
+    ]
+  },
+  "symphony-spread": {
+    "width": 1130,
+    "height": 1336,
+    "files": [
+      [
+        768,
+        "symphony-spread-768.webp"
+      ],
+      [
+        1130,
+        "symphony-spread-1130.webp"
+      ]
+    ]
+  },
+  "symphony-wrap": {
+    "width": 1500,
+    "height": 628,
+    "files": [
+      [
+        768,
+        "symphony-wrap-768.webp"
+      ],
+      [
+        1500,
+        "symphony-wrap-1500.webp"
+      ]
+    ]
+  },
+  "mother-spread": {
+    "width": 1400,
+    "height": 873,
+    "files": [
+      [
+        768,
+        "mother-spread-768.webp"
+      ],
+      [
+        1400,
+        "mother-spread-1400.webp"
+      ]
+    ]
+  },
+  "library-spread": {
+    "width": 1400,
+    "height": 1096,
+    "files": [
+      [
+        768,
+        "library-spread-768.webp"
+      ],
+      [
+        1400,
+        "library-spread-1400.webp"
+      ]
+    ]
+  },
+  "magazine-spread": {
+    "width": 1400,
+    "height": 840,
+    "files": [
+      [
+        768,
+        "magazine-spread-768.webp"
+      ],
+      [
+        1400,
+        "magazine-spread-1400.webp"
+      ]
+    ]
+  },
+  "magazine-fashion": {
+    "width": 1400,
+    "height": 840,
+    "files": [
+      [
+        768,
+        "magazine-fashion-768.webp"
+      ],
+      [
+        1400,
+        "magazine-fashion-1400.webp"
+      ]
+    ]
+  },
+  "rollup-two": {
+    "width": 1200,
+    "height": 4456,
+    "files": [
+      [
+        768,
+        "rollup-two-768.webp"
+      ],
+      [
+        1200,
+        "rollup-two-1200.webp"
+      ]
+    ]
+  },
+  "rollup-three": {
+    "width": 1200,
+    "height": 4456,
+    "files": [
+      [
+        768,
+        "rollup-three-768.webp"
+      ],
+      [
+        1200,
+        "rollup-three-1200.webp"
+      ]
+    ]
+  },
+  "packaging": {
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      [
+        768,
+        "packaging-768.webp"
+      ],
+      [
+        1536,
+        "packaging-1536.webp"
+      ]
+    ]
+  }
+}
